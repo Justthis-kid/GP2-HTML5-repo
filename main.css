@@ -1,0 +1,47 @@
+html, body {
+    background-color: black;
+    color: rgb(47, 255, 57);
+}
+
+h1 {
+    font-size:3em;
+}
+button {
+    margin-top:5em;
+    border-radius:2px;
+    border: 0.2em solid rgb(47, 255, 57);
+    background-color: black;
+    color: rgb(47, 255, 57);
+}
+
+button:active {
+    background-color: rgb(47, 255, 57);
+    color: black;
+    border: 0.2em solid black;
+}
+
+* {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: left;
+} 
+
+.inventory {
+    display: grid;
+    grid-template-columns: 3em 3em 3em 3em 3em;
+    grid-template-rows:0 ;
+    grid-gap: 1em;
+}
+
+.item-slot {
+    width: 3em;
+    height: 3em;
+    border: 0.2em solid rgb(47, 255, 57);
+}
+
+.item-slot:hover {
+    background-color: rgb(47, 255, 57);
+    color: black;
+    border: 0.2em solid black;
+    cursor: pointer;
+    transform:scale(0.8) time(2s);
+}
